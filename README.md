@@ -1,56 +1,25 @@
-# Antje Barth
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+  <img alt="Antje Barth — Member of Technical Staff at Gimlet Labs" src="./assets/header-light.svg" width="100%" />
+</picture>
 
-**AI product strategy · Performance engineering · Developer experience**
+Building heterogeneous AI inference systems at **[Gimlet Labs](https://gimletlabs.ai)**—running agentic workloads across diverse silicon for step-change latency and throughput. Outside work, I publish reproducible experiments on GPU/SRAM bottlenecks and build practical eval tools so teams know what’s actually worth shipping.
 
-I work at the intersection of AI systems and product decisions: what the technology can deliver, how to evaluate it, and what makes it useful to people.
+## Research & Tools
 
-My current focus is writing about AI performance engineering. I explore how models run on real hardware, what limits their performance, and how choices in inference, GPU kernels, and serving systems affect latency, throughput, and cost. My writing combines clear explanations, diagrams, and reproducible experiments so readers can understand the mechanisms and check the results.
+| Project | Focus | Key Question / Takeaway |
+| :--- | :--- | :--- |
+| **[antje/research](https://github.com/antje/research)** | `Inference` | **[More batch won’t make decode compute-bound](https://github.com/antje/research/tree/main/posts/2026-09-28-pm-decode-wants-sram)** — Why KV-cache traffic keeps decode memory-bound.<br/>**[Why a bad guesser can’t skew what your model says](https://github.com/antje/research/tree/main/posts/2026-10-25-pm-bad-guesser-same-answer)** — Speculative decoding math & runnable proof. |
+| **[antje/bakeoff](https://github.com/antje/bakeoff)** | `Agent Evals` | Turn real agent logs into a multi-model bakeoff ranked by *cost per correct call*. |
+| **[antje/product-coach](https://github.com/antje/product-coach)** | `Decision Loops` | Coaching skills that challenge product bets with your own metrics—and keep score on their advice. |
 
-I bring a product management perspective to this work: choosing meaningful metrics, understanding user needs, testing assumptions, and deciding which improvements are worth building. My background spans nearly 20 years across data center infrastructure, data platforms, and AI.
+## Books, Teaching & Community
 
-## Current work
-
-**[AI performance research](https://github.com/antje/research)**  
-Technical articles and runnable experiments on inference systems, GPU performance, scheduling, and serving economics. Each article starts with a specific question, explains the mechanism, and provides the evidence behind its conclusions.
-
-A few places to start:
-
-- **[More batch won’t make decode compute-bound](https://github.com/antje/research/tree/main/posts/2026-09-28-pm-decode-wants-sram)** — How KV-cache traffic limits decode performance, even as batch size grows.
-- **[Why a bad guesser can’t skew what your model says](https://github.com/antje/research/tree/main/posts/2026-10-25-pm-bad-guesser-same-answer)** — How speculative decoding preserves the target model’s output distribution while changing its speed.
-
-**[bakeoff](https://github.com/antje/bakeoff)**  
-A model evaluation tool built around your own agent workloads. Compare accuracy, latency, and cost, then use cost per correct call to inform model selection.
-
-**[product-coach](https://github.com/antje/product-coach)**  
-A project exploring how product teams can review decisions and learn from their outcomes. Coaching skills challenge assumptions using the team’s own evidence; a companion app is in development to track whether that advice holds up.
-
-## Product strategy and practice
-
-My product work spans strategy, developer experience, adoption, analytics, and experimentation. I’m interested in how teams turn an uncertain opportunity into a clear decision: what to build, what evidence to gather, how to measure success, and when to change direction.
-
-Selected case studies from my Product School capstone work:
-
-- **[AI product strategy](https://github.com/antje/product-school-ai-product-strategy-for-leaders)** — A strategy for product-coach covering positioning, pricing, a data flywheel, and criteria for stopping the investment.
-- **[Product analytics and experimentation](https://github.com/antje/product-school-product-analytics-and-experimentation)** — An activation and experimentation strategy for a SaaS product with stalled trial conversion.
-- **[AI evaluations](https://github.com/antje/product-school-ai-evals)** — An evaluation of whether a competitive-intelligence agent is ready to ship, with a recommendation to hold and explicit conditions for reconsidering.
-
-## Books and teaching
-
-I co-authored two O’Reilly books:
-
-- **[Generative AI on AWS](https://www.amazon.com/Generative-AWS-Context-Aware-Multimodal-Applications/dp/1098159225)** — Building generative AI applications.
-- **[Data Science on AWS](https://www.amazon.com/Data-Science-AWS-End-End/dp/1492079391)** — Building data science and machine learning workflows.
-
-I’m also a DeepLearning.AI instructor and curriculum developer for **[Generative AI with Large Language Models](https://www.deeplearning.ai/courses/generative-ai-with-llms/)** and **Practical Data Science**.
-
-## Speaking and community
-
-I speak about AI systems, developer experience, and applied AI. My speaking and conference work includes AI Engineer World’s Fair, O’Reilly AI Superstream, Open Source Summit North America, and MCP Dev Summit.
-
-- **[Perception Agents](https://www.youtube.com/watch?v=2JX6JYyQG4Y)** — My AI Engineer World’s Fair 2026 keynote on agents that see and act on a screen.
-- Co-host of the **[AI Performance Engineering Meetup](https://www.meetup.com/ai-performance-engineering/)**.
-- Co-founder of the Düsseldorf chapter of **[Women in Big Data](https://www.womeninbigdata.org/)**.
+- **O’Reilly Author:** **[Generative AI on AWS](https://www.amazon.com/Generative-AWS-Context-Aware-Multimodal-Applications/dp/1098159225)** & **[Data Science on AWS](https://www.amazon.com/Data-Science-AWS-End-End/dp/1492079391)**
+- **DeepLearning.AI Instructor (500K+ learners):** **[Generative AI with Large Language Models](https://www.deeplearning.ai/courses/generative-ai-with-llms/)** & **Practical Data Science**
+- **Speaking & Meetups:** **[Perception Agents](https://www.youtube.com/watch?v=2JX6JYyQG4Y)** (AI Engineer World’s Fair 2026 Keynote) · Co-host of the **[AI Performance Engineering Meetup](https://www.meetup.com/ai-performance-engineering/)** · Co-founder of the Düsseldorf chapter of **[Women in Big Data](https://www.womeninbigdata.org/)**
 
 ---
 
-San Francisco Bay Area · [Website](https://antje.dev) · [LinkedIn](https://www.linkedin.com/in/antje-barth) · [YouTube](https://www.youtube.com/@AIPerformanceEngineering) · [X](https://x.com/anbarth)
+San Francisco Bay Area · [Gimlet Labs](https://gimletlabs.ai) · [Website](https://antje.dev) · [YouTube](https://www.youtube.com/@AIPerformanceEngineering) · [LinkedIn](https://www.linkedin.com/in/antje-barth) · [X](https://x.com/anbarth)
