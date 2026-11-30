@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="212" viewBox="0 0 760 212" role="img" aria-label="Antje Barth — Member of Technical Staff at Gimlet Labs">
+  <rect x="0.5" y="0.5" width="759" height="211" rx="10" fill="#0f141c" stroke="#30363d" stroke-width="1" />
+
+  <!-- Subtle Log-Log Grid -->
+  <g stroke="#21262d" stroke-width="1">
+    <line x1="424" y1="34" x2="732" y2="34" />
+    <line x1="424" y1="78" x2="732" y2="78" />
+    <line x1="424" y1="122" x2="732" y2="122" />
+    <line x1="424" y1="166" x2="732" y2="166" />
+    <line x1="476" y1="24" x2="476" y2="168" />
+    <line x1="540" y1="24" x2="540" y2="168" />
+    <line x1="604" y1="24" x2="604" y2="168" />
+    <line x1="668" y1="24" x2="668" y2="168" />
+  </g>
+
+  <!-- Left Typography -->
+  <text x="28" y="54" fill="#38bdf8" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-weight="600" letter-spacing="1.2">AI SYSTEMS · MULTI-SILICON INFERENCE</text>
+  <text x="28" y="96" fill="#f0f6fc" font-size="34" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Antje Barth</text>
+  <text x="28" y="124" fill="#8b949e" font-size="14" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Member of Technical Staff · Gimlet Labs</text>
+
+  <!-- Topic Pills -->
+  <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12">
+    <rect x="28" y="148" width="84" height="26" rx="13" fill="#161b22" stroke="#30363d" />
+    <text x="70" y="165" text-anchor="middle" fill="#8b949e">kernels</text>
+
+    <rect x="120" y="148" width="102" height="26" rx="13" fill="#161b22" stroke="#30363d" />
+    <text x="171" y="165" text-anchor="middle" fill="#8b949e">schedulers</text>
+
+    <rect x="230" y="148" width="114" height="26" rx="13" fill="#161b22" stroke="#30363d" />
+    <text x="287" y="165" text-anchor="middle" fill="#8b949e">agent evals</text>
+  </g>
+
+  <!-- Log-Log Roofline Axes -->
+  <line x1="424" y1="168" x2="732" y2="168" stroke="#484f58" stroke-width="1.5" />
+  <line x1="424" y1="24" x2="424" y2="168" stroke="#484f58" stroke-width="1.5" />
+  <text x="410" y="96" transform="rotate(-90 410 96)" text-anchor="middle" fill="#8b949e" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">FLOP/s</text>
+
+  <!-- Ridge Point Vertical Guide -->
+  <line x1="558" y1="40" x2="558" y2="168" stroke="#484f58" stroke-width="1.25" stroke-dasharray="4 4" opacity="0.7" />
+  <text x="566" y="158" fill="#8b949e" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">ridge point</text>
+
+  <!-- Single Roofline Curve (exact 45° memory-bandwidth slope -> flat compute ceiling) -->
+  <path d="M 434 164 L 558 40 L 728 40" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linejoin="round" />
+  <circle cx="558" cy="40" r="4" fill="#38bdf8" />
+
+  <!-- Slope & Ceiling Labels -->
+  <text x="487" y="93" transform="rotate(-45 487 93)" text-anchor="middle" fill="#34d399" font-size="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">memory bandwidth bound</text>
+  <text x="643" y="30" text-anchor="middle" fill="#38bdf8" font-size="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600">compute bound</text>
+
+  <!-- X-Axis Label -->
+  <text x="558" y="190" fill="#8b949e" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">arithmetic intensity →</text>
+</svg>
